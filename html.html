@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CAR HUB - The Auto World</title>
+    <link rel="stylesheet" href="css.css">
+    <script src="js.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>CAR HUB</h1>
+    <p>The Auto World</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('cars')">Cars</button>
+    <button onclick="showPage('compare')">Compare</button>
+    <button onclick="showPage('booking')">Booking</button>
+    <button onclick="showPage('about')">About</button>
+    <button onclick="showPage('contact')">Contact</button>
+</nav>
+
+<section id="home" class="page active">
+    <div class="home">
+        <h2>Welcome to CAR HUB</h2>
+        <p>Explore luxury, sports and powerful cars.</p>
+        <p>Find your dream car at one place!</p>
+        <button onclick="showPage('cars')">Explore Cars</button>
+    </div>
+</section>
+
+<section id="cars" class="page">
+    <h2>Our Car Collection</h2>
+    <div class="car-container" id="carContainer"></div>
+</section>
+
+<section id="compare" class="page">
+    <h2>Compare Your Cars</h2>
+    <div class="box">
+        <select id="carOne"></select>
+        <select id="carTwo"></select>
+        <button onclick="compareCars()">Compare</button>
+        <div id="comparisonResult"></div>
+    </div>
+</section>
+
+<section id="booking" class="page">
+    <h2>Book Your Dream Car</h2>
+    <div class="box">
+        <form onsubmit="bookCar(event)">
+            <input id="customerName" placeholder="Your Name" required>
+            <input id="customerEmail" type="email" placeholder="Your Email" required>
+            <input id="customerPhone" type="tel" placeholder="Phone Number"
+                   pattern="[0-9]{10}" required>
+            <select id="bookingCar" required></select>
+            <input id="bookingDate" type="date" required>
+            <button>Book Test Drive</button>
+        </form>
+        <p id="bookingMessage"></p>
+    </div>
+</section>
+
+<section id="about" class="page">
+    <div class="about">
+        <h2>About CAR HUB</h2>
+        <p>CAR HUB is a car information website where you can explore different types of cars.</p>
+        <p>Compare cars, check ratings and book a test drive.</p>
+    </div>
+</section>
+
+<section id="contact" class="page">
+    <h2>Contact Us</h2>
+    <div class="box">
+        <form onsubmit="sendMessage(event)">
+            <input placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button>Send Message</button>
+        </form>
+    </div>
+</section>
+
+<div class="page-buttons">
+    <button onclick="previousPage()">← Back</button>
+    <button onclick="nextPage()">Next →</button>
+</div>
+
+<footer>
+    <p>© 2026 CAR HUB | The Auto World</p>
+    <p>Created with HTML, CSS and JavaScript</p>
+</footer>
+
+</body>
+</html>
